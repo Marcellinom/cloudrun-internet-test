@@ -1,0 +1,1 @@
+{"name":"express-fetch","version":"1.0.0","description":"Simple Express app that fetches a provided URL and returns its response","main":"index.js","scripts":{"start":"node index.js"},"engines":{"node":"*"},"dependencies":{"express":"^5.1.0"}}
